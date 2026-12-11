@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link rel="stylesheet" href="style.css" />
+    <title>Marvel vs DC</title>
+  </head>
+  <body>
+    <div class="column1 green">
+      <div class="logoBlock black center-content">
+        <img
+          class="interactive-image"
+          src="images/SpiderLogo.png"
+          onclick="clearText1(); spiderEffect1(); spiderManName(); "
+        />
+      </div>
+      <div class="logoBlock black center-content">
+        <img
+          class="interactive-image"
+          src="images/NEW IRON MAN.png"
+          onclick="clearText1(); ironManEffect1(); ironManName();"
+        />
+      </div>
+      <div class="logoBlock black center-content">
+        <img
+          class="interactive-image"
+          src="images/UltronLogo.png"
+          onclick="clearText1(); UltronEffect1(); UltronName();"
+        />
+      </div>
+    </div>
+
+    <div class="column2 orange">
+      <div class="center-content nameBlock black">
+        <div id="nameBox1"></div>
+      </div>
+      <div class="center-content imageBlock black">
+        <img
+          class="interactive-image"
+          src="images/Marvel-Image.png"
+          onclick="marvelText()"
+          id="Marvel"
+        />
+      </div>
+      <div class="center-content textBlock black">
+        <div id="textBox1"></div>
+      </div>
+    </div>
+
+    <div class="column3 black center-content">
+      <img class="vs-logo" src="images/FinalVS.png" onclick="resetAll()" />
+    </div>
+
+    <div class="column4 blue">
+      <div class="center-content nameBlock black">
+        <div id="nameBox2"></div>
+      </div>
+      <div class="center-content imageBlock black">
+        <img
+          class="interactive-image"
+          src="images/DC-Image.png"
+          onclick="dcText()"
+          id="DC"
+        />
+      </div>
+      <div class="center-content textBlock black">
+        <div id="textBox2"></div>
+      </div>
+    </div>
+
+    <div class="column5 yellow">
+      <div class="logoBlock black center-content">
+        <img
+          class="interactive-image"
+          src="images/supermanLogo.png"
+          onclick="clearText2(); SupermanEffect1(); SupermanName(); "
+        />
+      </div>
+      <div class="logoBlock black center-content">
+        <img
+          class="interactive-image"
+          src="images/batmanLogo.png"
+          onclick="clearText2(); batmanEffect(); BatmanName(); "
+        />
+      </div>
+      <div class="logoBlock black center-content">
+        <img
+          class="interactive-image"
+          src="images/JokerLogo2.jpg"
+          onclick="clearText2(); JokerEffect(); JokerName(); "
+        />
+      </div>
+    </div>
+
+    <!-- this is an audio file you can play using JavaScript -->
+    <script src="script.js"></script>
+  </body>
+</html>
